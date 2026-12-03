@@ -1,28 +1,28 @@
 class Mew < Formula
   desc "Terminal AI coding assistant"
   homepage "https://mew.computer"
-  version "0.2.0-pre.20261201.155"
+  version "0.2.0-pre.20261203.156"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261201.155/mew-v0.2.0-pre.20261201.155-aarch64-apple-darwin.tar.gz"
-      sha256 "71bad4e3a1164c3a077a568a1727475a66a01fdb55159d845fc5aa5169293469"
+      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261203.156/mew-v0.2.0-pre.20261203.156-aarch64-apple-darwin.tar.gz"
+      sha256 "19d68eb5130df907aac610d4e89c0422ff7c63db60316904ae0638cd8ef169ee"
     end
     on_intel do
-      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261201.155/mew-v0.2.0-pre.20261201.155-x86_64-apple-darwin.tar.gz"
-      sha256 "aa43ac5363151dc1447b59c2c0f0a6c140ea788e6d70252ab577f57d8763f76b"
+      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261203.156/mew-v0.2.0-pre.20261203.156-x86_64-apple-darwin.tar.gz"
+      sha256 "92a8ee17b7b42fb684ad29b3171b0149ec859c785787a55bf343b1d54c15b8ef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261201.155/mew-v0.2.0-pre.20261201.155-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "acc74ca09582273c47dffd3e5c799d91904155e9eb8d316b69fd9b7b0dfc6184"
+      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261203.156/mew-v0.2.0-pre.20261203.156-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a099dc7127f57ee45653ff4b13c90459a0de3b717f28f4e4c2d2d4bd0630d01"
     end
     on_intel do
-      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261201.155/mew-v0.2.0-pre.20261201.155-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ffb3a7a08fc19381130b07c38b10814d9c7184077cd982cb39edfa34f0a36596"
+      url "https://github.com/mewcomputer/mew/releases/download/nightly-v0.2.0-pre.20261203.156/mew-v0.2.0-pre.20261203.156-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "521d53f7cd2df0fad461fcb320aeeaef7b2f489b57e6f7abd1c2dc6f599d25de"
     end
   end
 
